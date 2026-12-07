@@ -1,5 +1,11 @@
 # Changelog
 
+## v4.0.7 (2026-12-07)
+
+### Fix
+
+- ensure private datasets are served the no package error too
+
 ## v4.0.6 (2026-11-23)
 
 ### Fix
